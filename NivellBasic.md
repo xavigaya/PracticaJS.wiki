@@ -2,7 +2,7 @@
 
 ## Coneixem JavaScript
 JavaScript és un llenguatge de programació creat fa més de 20 anys que oferia suport des del navegador. Per aquest motiu va adquirir força popularitat en la creació de webs.
-El trinomi de HTML, CSS i JS converteix les webs en altament atractives. L'HTML aporta l'estructura i el contingut, la CSS aporta l'estil i formatació, i el JS aporta la interactivitat i dinamisme <sup>[1]</sup>(./NivellBasic#refer%C3%A8ncies).
+El trinomi de HTML, CSS i JS converteix les webs en altament atractives. L'HTML aporta l'estructura i el contingut, la CSS aporta l'estil i formatació, i el JS aporta la interactivitat i dinamisme <sup>[1](./NivellBasic#refer%C3%A8ncies)</sup>.
 Inicialment, el JS va néixer com un llenguatge que s'executava en els clients (*Client Side*), però des de ja fa un temps, s'ha començat a utilitzar també en els servidors (*Server Side*).
 Això ha fet que l'ús i popularitat del llenguatge s'hagi vist alterat considerablement, juntament amb l'acceptació com a estàndard amb el HTML5.
 
@@ -13,7 +13,7 @@ Això ha fet que l'ús i popularitat del llenguatge s'hagi vist alterat consider
 
 ## Desambiguació
 El JavaScript no té res a veure amb el llenguatge de programació Java. Tan sols coincideixen en una part del nom, i res més.
-Com déiem abans, el JavaScript és un llenguatge estàndard. L'organisme encarregat de l'estandardització és ECMA, i la darrera versió d'aquest estàndard que s'ha publicat és el ECMAScript 2019 <sup>[2]</sup>(./NivellBasic#refer%C3%A8ncies).
+Com déiem abans, el JavaScript és un llenguatge estàndard. L'organisme encarregat de l'estandardització és ECMA, i la darrera versió d'aquest estàndard que s'ha publicat és el ECMAScript 2019 <sup>[2](./NivellBasic#refer%C3%A8ncies)</sup>.
 
 ---
 ## Referències
