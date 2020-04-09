@@ -17,5 +17,5 @@ Com deiem abans, el JavaScript és un llenaguatge estàndard. L'organisme escarr
 
 ---
 ## Referències
-[1] ECMAScript, Juny 2019, [https://www.ecma-international.org/ecma-262/10.0/index.html](https://www.ecma-international.org/ecma-262/10.0/index.html)
+* [### 1] ECMAScript, Juny 2019, [https://www.ecma-international.org/ecma-262/10.0/index.html](https://www.ecma-international.org/ecma-262/10.0/index.html)
 ---
