@@ -18,6 +18,7 @@ Tan Chrome, com Firefox, com la darrera versió de MS Edge, amb la combinació d
 
 [Segueix amb Nivel Bàsic - Tipus de Dades](https://github.com/xavigaya/PracticaJS/wiki/Nivell-B%C3%A0sic---Tipus-de-Dades-Primitives)
 https://github.com/xavigaya/PracticaJS/wiki/Nivell-B%C3%A0sic---Tipus-de-Dades-Primitives
+
 ---
 #### Referències
 ###### 1: *vim*, [https://www.vim.org/](https://www.vim.org/)
