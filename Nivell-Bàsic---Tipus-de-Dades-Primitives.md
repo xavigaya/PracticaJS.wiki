@@ -3,7 +3,7 @@ Les dades primitives són els valors més bàsics que poden tenir les variables 
 
 ## Tipus de dades primitives
 | Tipus | Descripció | Exemple / Valors |
-| :---  | :----: | ---: |
+| :---  | :----: | :--- |
 | `undefined` | qualsevol variable que no té cap valor assignat té el valor *undefined* | |
 | `null` | el tipus *null* només té un valor que és `null` | |
 | `boolean` | aquest tipus de dades pot tenir dos valor *true* o *false* | |
