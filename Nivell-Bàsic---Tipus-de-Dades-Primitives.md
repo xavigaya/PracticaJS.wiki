@@ -1,5 +1,8 @@
 ## Què són les Dades Primitives
-Les dades primitives són els valors més bàsics que poden tenir les variables en un llenguatge de programació. Aquests tipus de dades ens permeten crear objectes o altres tipus de dades més complexes.
+> Un tipus de dada és la definició del conjunt de valors vàlids que poden
+prendre unes dades i el conjunt de transformacions que s’hi pot fer. <sup>[1]()</sup>
+
+Les dades primitives són els **valors més bàsics** que poden tenir les variables en un llenguatge de programació. Aquests tipus de dades ens permeten crear objectes o altres tipus de dades més complexes.
 
 ## Tipus de dades primitives
 | Tipus | Descripció | Exemple / Valors |
@@ -13,8 +16,22 @@ Les dades primitives són els valors més bàsics que poden tenir les variables 
 
 ## Com podem saber de quin tipus és una dada?
 Per saber de quin tipus és una dada, podem utilitzar la funció `typeof()`.
+
 [Obriu la consola](https://github.com/xavigaya/PracticaJS/wiki/Nivell-B%C3%A0sic---Comencem#acc%C3%A9s-a-la-consola-en-alguns-navegadors) i teclegeu el següent:
-```
-  typeof(true)
-  // ens retornarà *true*
-```
+  ```
+    > typeof(true)
+    < "boolean"    <-- això és el que ens retornarà
+    > typeof 5
+    < "number"
+    > typeof "hola"
+    < "string"
+    > typeof a
+    < "undefined"
+    > typeof null
+    < "object"
+  ```
+
+
+---
+#### Referències
+###### 1: Estructura d'un programa informàtic. Tipus de dades simples, IOC - Institut Obert de Catalunya, [https://ioc.xtec.cat/materials/FP/Materials/IC_S_INF/INF_IC_S_M03/web/html/media/fp_asix_m03_u1_pdfindex.pdf](https://ioc.xtec.cat/materials/FP/Materials/IC_S_INF/INF_IC_S_M03/web/html/media/fp_asix_m03_u1_pdfindex.pdf)
