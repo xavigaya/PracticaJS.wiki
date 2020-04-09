@@ -1,6 +1,6 @@
 ## Què són les Dades Primitives
 > *Un tipus de dada és la definició del conjunt de valors vàlids que poden
-prendre unes dades i el conjunt de transformacions que s’hi pot fer.* <sup>[1](https://github.com/xavigaya/PracticaJS/wiki/Nivell-B%C3%A0sic---Tipus-de-Dades-Primitives#1-estructura-dun-programa-inform%C3%A0tic-tipus-de-dades-simples-ioc---institut-obert-de-catalunya-httpsiocxteccatmaterialsfpmaterialsic_s_infinf_ic_s_m03webhtmlmediafp_asix_m03_u1_pdfindexpdf)</sup>
+prendre unes dades i el conjunt de transformacions que s’hi pot fer.* <sup>[1](./Nivell-B%C3%A0sic---Tipus-de-Dades-Primitives#1-estructura-dun-programa-inform%C3%A0tic-tipus-de-dades-simples-ioc---institut-obert-de-catalunya-httpsiocxteccatmaterialsfpmaterialsic_s_infinf_ic_s_m03webhtmlmediafp_asix_m03_u1_pdfindexpdf)</sup>
 
 Les dades primitives són els **valors més bàsics** que poden tenir les variables en un llenguatge de programació. Aquests tipus de dades ens permeten crear objectes o altres tipus de dades més complexes.
 
@@ -12,7 +12,7 @@ Les dades primitives són els **valors més bàsics** que poden tenir les variab
 | `boolean` | aquest tipus de dades pot tenir dos valor `true` o `false` | |
 | `string` | per representar dades de text. És una seqüència de caràcters UTF-16 | |
 | `number` | per representar dades de numèriques | |
-| `object` | per representar dades complexes que contenen varies dades | | <sup>[2]()</sup>
+| `object` | per representar dades complexes que contenen varies dades | | <sup>[2](./Nivell-B%C3%A0sic---Tipus-de-Dades-Primitives#2-primitive-data-types-100daysofvanillajs-what-is-javascript-primitive-data-types--let-var-and-const-httpsdevtotaeluralexis100daysofvanillajs-what-is-javascript-primitive-data-types-let-var-and-const-4040primitive-data-types)</sup>
 ## Com podem saber de quin tipus és una dada?
 Per saber de quin tipus és una dada, podem utilitzar la funció `typeof()`.
 
