@@ -13,4 +13,9 @@ Això ha fet que l'ús i popularitat del llenguatge s'hagi vist alterat consider
 
 ### Desambiguació
 El JavaScript no té res a veure amb el llenguatge de programació Java. Tan sols coincideixen en una part del nom, i res més.
-Com deiem abans, el JavaScript és un llenaguatge estàndard. L'organisme escarregat de la estandardització és ECMA, i la darrera versió d'aquest estàndard que s'ha publicat és el [ECMAScript 2019](https://www.ecma-international.org/ecma-262/10.0/index.html).
+Com deiem abans, el JavaScript és un llenaguatge estàndard. L'organisme escarregat de la estandardització és ECMA, i la darrera versió d'aquest estàndard que s'ha publicat és el [ECMAScript 2019](#1).
+
+---
+## Referències
+[1] ECMAScript, Juny 2019, [https://www.ecma-international.org/ecma-262/10.0/index.html](https://www.ecma-international.org/ecma-262/10.0/index.html)
+---
