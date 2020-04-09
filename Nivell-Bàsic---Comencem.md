@@ -19,8 +19,8 @@ Tan Chrome, com Firefox, com la darrera versió de MS Edge, amb la combinació d
 
 ---
 #### Referències
-###### 1: vim, [https://www.vim.org/](https://www.vim.org/)
-###### 2: Sublime Text, [https://www.sublimetext.com/3](https://www.sublimetext.com/3)
-###### 3: Notepad++, [https://notepad-plus-plus.org/](https://notepad-plus-plus.org/)
-###### 4: Atom, [https://atom.io/](https://atom.io/)
+###### 1: *vim*, [https://www.vim.org/](https://www.vim.org/)
+###### 2: *Sublime Text*, [https://www.sublimetext.com/3](https://www.sublimetext.com/3)
+###### 3: *Notepad++*, [https://notepad-plus-plus.org/](https://notepad-plus-plus.org/)
+###### 4: *Atom*, [https://atom.io/](https://atom.io/)
 ---
