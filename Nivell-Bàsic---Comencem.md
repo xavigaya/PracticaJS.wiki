@@ -16,7 +16,8 @@ La consola és un complement que tenen els navegadors als que es pot accedir:
 ### Accés a la consola en alguns navegadors
 Tan Chrome, com Firefox, com la darrera versió de MS Edge, amb la combinació de tecles *CTRL+MAYS+i* (*OPT+CMD+I* en MacOs) obrirem les eines de desenvolupament (Dev Tools), i a la pestanya *Consola* hi accedirem.
 
-
+[Segueix amb Nivel Bàsic - Tipus de Dades](https://github.com/xavigaya/PracticaJS/wiki/Nivell-B%C3%A0sic---Tipus-de-Dades-Primitives)
+https://github.com/xavigaya/PracticaJS/wiki/Nivell-B%C3%A0sic---Tipus-de-Dades-Primitives
 ---
 #### Referències
 ###### 1: *vim*, [https://www.vim.org/](https://www.vim.org/)
