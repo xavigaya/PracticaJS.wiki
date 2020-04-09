@@ -1,5 +1,3 @@
-# Nivell Bàsic
-
 ## Coneixem JavaScript
 JavaScript és un llenguatge de programació creat fa més de 20 anys que oferia suport des del navegador. Per aquest motiu va adquirir força popularitat en la creació de webs.
 El trinomi de HTML, CSS i JS converteix les webs en altament atractives. L'HTML aporta l'estructura i el contingut, la CSS aporta l'estil i formatació, i el JS aporta la interactivitat i dinamisme <sup>[1](./NivellBasic#refer%C3%A8ncies)</sup>.

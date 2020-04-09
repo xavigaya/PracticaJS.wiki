@@ -1,4 +1,3 @@
-# Nivell Bàsic - Comencem
 ## Com utilitzem JavaScript?
 Per començar a programar amb JavaScript necessitarem:
 * un editor de text
