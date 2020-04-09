@@ -1,4 +1,16 @@
 # Nivell Bàsic
 
 ## Coneixem JavaScript
-JavaScript és un llenguatge de programació
+JavaScript és un llenguatge de programació creat fa més de 20 anys que oferia suport des del navegador. Per aquest motiu va adquirir força popularitat en la creació de webs.
+El trinomi de HTML, CSS i JS converteix les webs en altament atractives. L'HTML aporta l'estructura i el contingut, la CSS aporta l'estil i formatació, i el JS aporta la interactivitat i dinamisme.
+Inicialment, el JS va nèixer com un llenguatge que s'executava en els clients (*Client Side*), però des de ja fa un temps, s'ha començat a utilitzar també en els servidors (*Server Side*).
+Això ha fet que l'ús i popularitat del llenguatge s'hagi vist alterat considerameblemt, juntament amb l'acceptació com a estàndard amb el HTML5.
+
+### Més detalls del JS
+* És un **llenguatge d'alt nivell**, o el que és el mateix, és un llenguatge en el que no necessitem saber res del maquinari que l'executarà per a dur a terme la programació de les aplicacions.
+
+* És un **llenguatge interpretat**, o el que és el mateix, és un llenguatge que no requereix compilació per a executar-lo. Això no és ben bé cert, ja que la compilació es dona en el moment previ a l'execució, i ho fa el propi navegador, de manera transparent a l'usuari.
+
+### Desambiguació
+El JavaScript no té res a veure amb el llenguatge de programació Java. Tan sols coincideixen en una part del nom, i res més.
+Com deiem abans, el JavaScript és un llenaguatge estàndard. L'organisme escarregat de la estandardització és ECMA, i la darrera versió d'aquest estàndard que s'ha publicat és el [ECMAScript 2019](https://www.ecma-international.org/ecma-262/10.0/index.html).
