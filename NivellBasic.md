@@ -2,7 +2,7 @@
 
 ## Coneixem JavaScript
 JavaScript és un llenguatge de programació creat fa més de 20 anys que oferia suport des del navegador. Per aquest motiu va adquirir força popularitat en la creació de webs.
-El trinomi de HTML, CSS i JS converteix les webs en altament atractives. L'HTML aporta l'estructura i el contingut, la CSS aporta l'estil i formatació, i el JS aporta la interactivitat i dinamisme [^1^](./NivellBasic#refer%C3%A8ncies).
+El trinomi de HTML, CSS i JS converteix les webs en altament atractives. L'HTML aporta l'estructura i el contingut, la CSS aporta l'estil i formatació, i el JS aporta la interactivitat i dinamisme ^[1]^(./NivellBasic#refer%C3%A8ncies).
 Inicialment, el JS va nèixer com un llenguatge que s'executava en els clients (*Client Side*), però des de ja fa un temps, s'ha començat a utilitzar també en els servidors (*Server Side*).
 Això ha fet que l'ús i popularitat del llenguatge s'hagi vist alterat considerameblemt, juntament amb l'acceptació com a estàndard amb el HTML5.
 
@@ -17,8 +17,6 @@ Com deiem abans, el JavaScript és un llenaguatge estàndard. L'organisme escarr
 
 ---
 ## Referències
-1. Font d'informació general sobre JavaScript
-\#100DaysOfVanillaJS: What is JavaScript, Primitive Data Types & Let, Var and Const, [https://dev.to/taeluralexis/100daysofvanillajs-what-is-javascript-primitive-data-types-let-var-and-const-4040](https://dev.to/taeluralexis/100daysofvanillajs-what-is-javascript-primitive-data-types-let-var-and-const-4040)
-1. ECMAScript 2019
-ECMAScript, Juny 2019, [https://www.ecma-international.org/ecma-262/10.0/index.html](https://www.ecma-international.org/ecma-262/10.0/index.html)
+1. *\#100DaysOfVanillaJS: What is JavaScript, Primitive Data Types & Let, Var and Const*, [https://dev.to/taeluralexis/100daysofvanillajs-what-is-javascript-primitive-data-types-let-var-and-const-4040](https://dev.to/taeluralexis/100daysofvanillajs-what-is-javascript-primitive-data-types-let-var-and-const-4040)
+1. *ECMAScript, Juny 2019*, [https://www.ecma-international.org/ecma-262/10.0/index.html](https://www.ecma-international.org/ecma-262/10.0/index.html)
 ---
