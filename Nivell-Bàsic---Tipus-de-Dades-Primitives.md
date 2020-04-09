@@ -1,6 +1,6 @@
 ## Què són les Dades Primitives
-> Un tipus de dada és la definició del conjunt de valors vàlids que poden
-prendre unes dades i el conjunt de transformacions que s’hi pot fer. <sup>[1]()</sup>
+> *Un tipus de dada és la definició del conjunt de valors vàlids que poden
+prendre unes dades i el conjunt de transformacions que s’hi pot fer.* <sup>[1]()</sup>
 
 Les dades primitives són els **valors més bàsics** que poden tenir les variables en un llenguatge de programació. Aquests tipus de dades ens permeten crear objectes o altres tipus de dades més complexes.
 
