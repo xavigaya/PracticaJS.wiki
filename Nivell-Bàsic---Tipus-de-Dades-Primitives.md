@@ -12,7 +12,8 @@ Les dades primitives són els **valors més bàsics** que poden tenir les variab
 | `boolean` | aquest tipus de dades pot tenir dos valor `true` o `false` | |
 | `string` | per representar dades de text. És una seqüència de caràcters UTF-16 | |
 | `number` | per representar dades de numèriques | |
-| `object` | per representar dades complexes que contenen varies dades | | <sup>[2](./Nivell-B%C3%A0sic---Tipus-de-Dades-Primitives#2-primitive-data-types-100daysofvanillajs-what-is-javascript-primitive-data-types--let-var-and-const-httpsdevtotaeluralexis100daysofvanillajs-what-is-javascript-primitive-data-types-let-var-and-const-4040primitive-data-types)</sup>
+| `object` | per representar dades complexes que contenen varies dades | |
+*Font de la informació* <sup>[2](./Nivell-B%C3%A0sic---Tipus-de-Dades-Primitives#2-primitive-data-types-100daysofvanillajs-what-is-javascript-primitive-data-types--let-var-and-const-httpsdevtotaeluralexis100daysofvanillajs-what-is-javascript-primitive-data-types-let-var-and-const-4040primitive-data-types)</sup>
 ## Com podem saber de quin tipus és una dada?
 Per saber de quin tipus és una dada, podem utilitzar la funció `typeof()`.
 
