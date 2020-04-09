@@ -6,7 +6,7 @@ Per començar a programar amb JavaScript necessitarem:
 * la consola
 
 ### Editor de text
-Qualsevol editor de text ens servirà: des de el Notepad de Windows, el vim<sup>[1](#vim)</sup> de la consola Linux, el Sublime Text [^2], el Notepad++ [^3],... Personalment acostumo a utilitzar un programari que es diu Atom [^4], però cadascú pot triar l'editor que prefereixi. El millor és provar-nes uns quants per poder triar amb millor criteri.
+Qualsevol editor de text ens servirà: des de el Notepad de Windows, el vim<sup>[1](./Nivell-B%C3%A0sic---Comencem#1-vim-httpswwwvimorg)</sup> de la consola Linux, el Sublime Text [^2], el Notepad++ [^3],... Personalment acostumo a utilitzar un programari que es diu Atom [^4], però cadascú pot triar l'editor que prefereixi. El millor és provar-nes uns quants per poder triar amb millor criteri.
 
 ### Navegador web
 Qualsevol dels navegadors estàndards que tenim instal·lats en els nostres sistemes ens servirà (Chrome, Firefox, Edge, Brave, ...), perquè com hem dit anteriorment, JS és estàndard, i per tant, funcionarà amb tots. Escolliu també el que més us agradi.
